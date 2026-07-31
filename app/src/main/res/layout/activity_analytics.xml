@@ -6,6 +6,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/background"
     tools:context=".AnalyticsActivity">
 
     <ScrollView
@@ -21,10 +22,12 @@
             android:padding="16dp">
 
             <!-- Header -->
+
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Analytics"
+                android:textColor="@color/text_primary"
                 android:textSize="24sp"
                 android:textStyle="bold"/>
 
@@ -32,9 +35,11 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Business Overview"
+                android:textColor="@color/text_secondary"
                 android:layout_marginBottom="20dp"/>
 
             <!-- Row 1 -->
+
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -46,19 +51,21 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginEnd="6dp"
-                    android:background="#E3F2FD"
+                    android:background="@color/card_background"
                     android:orientation="vertical"
                     android:padding="16dp">
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Total Sales"/>
+                        android:text="Total Sales"
+                        android:textColor="@color/text_primary"/>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="KES 24,500"
+                        android:textColor="@color/primary"
                         android:textStyle="bold"
                         android:textSize="20sp"/>
 
@@ -69,19 +76,21 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginStart="6dp"
-                    android:background="#E8F5E9"
+                    android:background="@color/card_background"
                     android:orientation="vertical"
                     android:padding="16dp">
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Customers"/>
+                        android:text="Customers"
+                        android:textColor="@color/text_primary"/>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="37"
+                        android:textColor="@color/primary"
                         android:textStyle="bold"
                         android:textSize="20sp"/>
 
@@ -90,6 +99,7 @@
             </LinearLayout>
 
             <!-- Row 2 -->
+
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -101,19 +111,21 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginEnd="6dp"
-                    android:background="#F5F5F5"
+                    android:background="@color/card_background"
                     android:orientation="vertical"
                     android:padding="16dp">
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Products Sold"/>
+                        android:text="Products Sold"
+                        android:textColor="@color/text_primary"/>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="128"
+                        android:textColor="@color/primary"
                         android:textStyle="bold"
                         android:textSize="20sp"/>
 
@@ -124,19 +136,21 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginStart="6dp"
-                    android:background="#FFF8E1"
+                    android:background="@color/card_background"
                     android:orientation="vertical"
                     android:padding="16dp">
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Top Product"/>
+                        android:text="Top Product"
+                        android:textColor="@color/text_primary"/>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Coffee Mug"
+                        android:textColor="@color/primary"
                         android:textStyle="bold"
                         android:textSize="18sp"/>
 
@@ -144,34 +158,31 @@
 
             </LinearLayout>
 
-            <!-- Sales Chart -->
+            <!-- Weekly Sales Trend -->
+
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Weekly Sales Trend"
+                android:textColor="@color/text_primary"
                 android:textStyle="bold"
                 android:textSize="16sp"
                 android:layout_marginBottom="8dp"/>
 
-            <FrameLayout
+            <com.github.mikephil.charting.charts.LineChart
+                android:id="@+id/lineChart"
                 android:layout_width="match_parent"
-                android:layout_height="180dp"
-                android:background="#F5F5F5"
-                android:layout_marginBottom="20dp">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:text="Sales Chart Coming Soon"/>
-
-            </FrameLayout>
-
+                android:layout_height="220dp"
+                android:layout_marginBottom="20dp"
+                android:background="@color/card_background"
+                android:padding="12dp"/>
             <!-- Sales Breakdown -->
+
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Sales Breakdown"
+                android:textColor="@color/text_primary"
                 android:textStyle="bold"
                 android:textSize="16sp"
                 android:layout_marginBottom="8dp"/>
@@ -180,34 +191,39 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:background="#F5F5F5"
+                android:background="@color/card_background"
                 android:padding="16dp"
                 android:layout_marginBottom="20dp">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Online Orders : 82"/>
+                    android:text="Online Orders : 82"
+                    android:textColor="@color/text_secondary"/>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="In-Store Orders : 46"
+                    android:textColor="@color/text_secondary"
                     android:layout_marginTop="8dp"/>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Average Order : KES 191"
+                    android:textColor="@color/text_secondary"
                     android:layout_marginTop="8dp"/>
 
             </LinearLayout>
 
             <!-- Top Categories -->
+
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Top Categories"
+                android:textColor="@color/text_primary"
                 android:textStyle="bold"
                 android:textSize="16sp"
                 android:layout_marginBottom="8dp"/>
@@ -216,34 +232,39 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:background="#F5F5F5"
+                android:background="@color/card_background"
                 android:padding="16dp"
                 android:layout_marginBottom="20dp">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="1. Drinks"/>
+                    android:text="1. Drinks"
+                    android:textColor="@color/text_secondary"/>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="2. Snacks"
+                    android:textColor="@color/text_secondary"
                     android:layout_marginTop="8dp"/>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="3. Stationery"
+                    android:textColor="@color/text_secondary"
                     android:layout_marginTop="8dp"/>
 
             </LinearLayout>
 
             <!-- Performance Summary -->
+
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Performance Summary"
+                android:textColor="@color/text_primary"
                 android:textStyle="bold"
                 android:textSize="16sp"
                 android:layout_marginBottom="8dp"/>
@@ -252,24 +273,27 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:background="#F5F5F5"
+                android:background="@color/card_background"
                 android:padding="16dp">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="• Sales increased by 12% this week"/>
+                    android:text="• Sales increased by 12% this week"
+                    android:textColor="@color/text_secondary"/>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="• 5 new customers joined"
+                    android:textColor="@color/text_secondary"
                     android:layout_marginTop="8dp"/>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="• Coffee Mug remains the top-selling product"
+                    android:textColor="@color/text_secondary"
                     android:layout_marginTop="8dp"/>
 
             </LinearLayout>

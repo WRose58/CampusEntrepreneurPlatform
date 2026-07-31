@@ -3,11 +3,11 @@ package com.example.campusentrepreneurplatform;
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.widget.Button;
-import android.widget.Switch;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.app.AppCompatDelegate;
+import androidx.appcompat.widget.SwitchCompat;
 
 public class SettingsActivity extends AppCompatActivity {
 
@@ -17,8 +17,8 @@ public class SettingsActivity extends AppCompatActivity {
     Button btnAbout;
     Button btnLogout;
 
-    Switch switchNotifications;
-    Switch switchDarkMode;
+    SwitchCompat switchNotifications;
+    SwitchCompat switchDarkMode;
 
     SharedPreferences preferences;
 

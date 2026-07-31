@@ -10,6 +10,7 @@ import com.github.mikephil.charting.charts.BarChart;
 import com.github.mikephil.charting.charts.LineChart;
 import com.github.mikephil.charting.charts.PieChart;
 import com.github.mikephil.charting.components.Description;
+import com.github.mikephil.charting.components.XAxis;
 import com.github.mikephil.charting.data.BarData;
 import com.github.mikephil.charting.data.BarDataSet;
 import com.github.mikephil.charting.data.BarEntry;
@@ -58,15 +59,27 @@ public class ChartsActivity extends AppCompatActivity {
 
         LineDataSet dataSet = new LineDataSet(entries, "Monthly Sales");
 
-        dataSet.setColor(Color.parseColor("#6200EE"));
-        dataSet.setCircleColor(Color.parseColor("#6200EE"));
+        dataSet.setColor(Color.parseColor("#10B981"));
+        dataSet.setCircleColor(Color.parseColor("#10B981"));
+        dataSet.setCircleHoleColor(Color.WHITE);
         dataSet.setLineWidth(3f);
         dataSet.setCircleRadius(5f);
-        dataSet.setValueTextSize(11f);
+        dataSet.setDrawValues(false);
+        dataSet.setMode(LineDataSet.Mode.CUBIC_BEZIER);
 
         LineData lineData = new LineData(dataSet);
-
         lineChart.setData(lineData);
+
+        XAxis xAxis = lineChart.getXAxis();
+        xAxis.setTextColor(Color.parseColor("#1F2937"));
+        xAxis.setDrawGridLines(false);
+
+        lineChart.getAxisLeft().setTextColor(Color.parseColor("#1F2937"));
+        lineChart.getAxisLeft().setDrawGridLines(false);
+
+        lineChart.getAxisRight().setEnabled(false);
+
+        lineChart.getLegend().setTextColor(Color.parseColor("#1F2937"));
 
         Description description = new Description();
         description.setText("");
@@ -75,7 +88,6 @@ public class ChartsActivity extends AppCompatActivity {
         lineChart.animateX(1500, Easing.EaseInOutQuart);
         lineChart.invalidate();
     }
-
     // ==========================
     // Customer Growth Bar Chart
     // ==========================
@@ -92,12 +104,24 @@ public class ChartsActivity extends AppCompatActivity {
 
         BarDataSet dataSet = new BarDataSet(entries, "New Customers");
 
-        dataSet.setColor(Color.parseColor("#03DAC5"));
-        dataSet.setValueTextSize(11f);
+        dataSet.setColor(Color.parseColor("#10B981"));
+        dataSet.setDrawValues(false);
 
         BarData data = new BarData(dataSet);
+        data.setBarWidth(0.6f);
 
         barChart.setData(data);
+
+        XAxis xAxis = barChart.getXAxis();
+        xAxis.setTextColor(Color.parseColor("#1F2937"));
+        xAxis.setDrawGridLines(false);
+
+        barChart.getAxisLeft().setTextColor(Color.parseColor("#1F2937"));
+        barChart.getAxisLeft().setDrawGridLines(false);
+
+        barChart.getAxisRight().setEnabled(false);
+
+        barChart.getLegend().setTextColor(Color.parseColor("#1F2937"));
 
         Description description = new Description();
         description.setText("");
@@ -123,26 +147,36 @@ public class ChartsActivity extends AppCompatActivity {
 
         ArrayList<Integer> colors = new ArrayList<>();
 
-        colors.add(Color.parseColor("#6200EE"));
-        colors.add(Color.parseColor("#03DAC5"));
-        colors.add(Color.parseColor("#BB86FC"));
-        colors.add(Color.parseColor("#FF9800"));
+        colors.add(Color.parseColor("#10B981"));
+        colors.add(Color.parseColor("#34D399"));
+        colors.add(Color.parseColor("#6EE7B7"));
+        colors.add(Color.parseColor("#A7F3D0"));
 
         dataSet.setColors(colors);
-
         dataSet.setValueTextSize(12f);
+        dataSet.setValueTextColor(Color.WHITE);
 
         PieData pieData = new PieData(dataSet);
-
         pieChart.setData(pieData);
+
+        pieChart.setCenterText("Sales");
+        pieChart.setCenterTextSize(18f);
+        pieChart.setCenterTextColor(Color.parseColor("#1F2937"));
+
+        pieChart.setHoleRadius(55f);
+        pieChart.setTransparentCircleRadius(60f);
+
+        pieChart.setEntryLabelColor(Color.DKGRAY);
+
+        pieChart.getLegend().setTextColor(Color.parseColor("#1F2937"));
 
         Description description = new Description();
         description.setText("");
 
         pieChart.setDescription(description);
-        pieChart.setCenterText("Sales");
-        pieChart.setCenterTextSize(18f);
-        pieChart.animateY(1500);
+
+        pieChart.animateY(1500, Easing.EaseInOutQuart);
         pieChart.invalidate();
     }
+
 }
