@@ -21,6 +21,9 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".LoyaltyActivity" />
+        <activity android:name=".RewardActivity" />
+        <activity android:name=".CollaborationActivity" />
     </application>
 
 </manifest>

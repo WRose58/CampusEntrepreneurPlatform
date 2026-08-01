@@ -2,4 +2,17 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- New Emerald Green Palette -->
+    <color name="primary">#10B981</color>
+    <color name="primary_dark">#059669</color>
+    <color name="accent">#34D399</color>
+    <color name="background">#FFFFFF</color>
+    <color name="card_background">#ECFDF5</color>
+    <color name="primary_text">#1F2937</color>
+    <color name="secondary_text">#6B7280</color>
+    <color name="divider">#E5E7EB</color>
+
+    <!-- Compatibility/Legacy -->
+    <color name="purple_500">#10B981</color> <!-- Replaced with primary -->
 </resources>
