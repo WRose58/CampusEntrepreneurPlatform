@@ -49,7 +49,9 @@
             </intent-filter>
 
         </activity>
-
+        <activity android:name=".LoyaltyActivity" />
+        <activity android:name=".RewardActivity" />
+        <activity android:name=".CollaborationActivity" />
     </application>
 
 </manifest>

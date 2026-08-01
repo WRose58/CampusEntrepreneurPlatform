@@ -1,26 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
 
-    <!-- Brand Colors -->
+    <!-- New Emerald Green Palette -->
     <color name="primary">#10B981</color>
     <color name="primary_dark">#059669</color>
-    <color name="primary_light">#34D399</color>
-
-    <!-- Background -->
+    <color name="accent">#34D399</color>
     <color name="background">#FFFFFF</color>
-
-    <!-- Cards -->
     <color name="card_background">#ECFDF5</color>
-
-    <!-- Text -->
-    <color name="text_primary">#1F2937</color>
-    <color name="text_secondary">#6B7280</color>
-
-    <!-- Divider -->
+    <color name="primary_text">#1F2937</color>
+    <color name="secondary_text">#6B7280</color>
     <color name="divider">#E5E7EB</color>
 
-    <!-- Other -->
-    <color name="white">#FFFFFF</color>
-    <color name="black">#000000</color>
-
+    <!-- Compatibility/Legacy -->
+    <color name="purple_500">#10B981</color> <!-- Replaced with primary -->
 </resources>
