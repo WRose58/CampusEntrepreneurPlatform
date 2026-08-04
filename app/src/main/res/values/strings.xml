@@ -1,3 +1,32 @@
 <resources>
     <string name="app_name">Campus Entrepreneur Platform</string>
+    <string name="register_new_customer">Register New Customer</string>
+    <string name="view_all_customers">View All Customers</string>
+    <string name="search_customers">Search Customers</string>
+    <string name="customer_management">Customer Management</string>
+    <string name="contact_information">Contact Information</string>
+    <string name="location">Location</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save_customer">Save Customer</string>
+    <string name="new_customer">New Customer</string>
+    <string name="edit_customer">Edit Customer</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="physical_address">Physical Address</string>
+    <string name="our_customers">Our Customers</string>
+    <string name="update_customer">Update Customer</string>
+    <string name="login">Login</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_to_your_account">Login to your account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="create_account">Create Account</string>
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="logout">Logout</string>
+    <string name="app_logo">App Logo</string>
 </resources>

@@ -18,7 +18,6 @@ import java.util.List;
 public class SearchCustomersActivity extends AppCompatActivity {
 
     private EditText etSearchQuery;
-    private Button btnSearch;
     private RecyclerView rvSearchResults;
     private CustomerAdapter adapter;
     private List<Customer> searchResults;
@@ -30,7 +29,7 @@ public class SearchCustomersActivity extends AppCompatActivity {
         setContentView(R.layout.activity_search_customers);
 
         etSearchQuery = findViewById(R.id.etSearchQuery);
-        btnSearch = findViewById(R.id.btnSearch);
+        Button btnSearch = findViewById(R.id.btnSearch);
         rvSearchResults = findViewById(R.id.rvSearchResults);
         rvSearchResults.setLayoutManager(new LinearLayoutManager(this));
 
@@ -67,8 +66,6 @@ public class SearchCustomersActivity extends AppCompatActivity {
                         Toast.makeText(this, "No customers found", Toast.LENGTH_SHORT).show();
                     }
                 })
-                .addOnFailureListener(e -> {
-                    Toast.makeText(this, "Search failed: " + e.getMessage(), Toast.LENGTH_SHORT).show();
-                });
+                .addOnFailureListener(e -> Toast.makeText(this, "Search failed: " + e.getMessage(), Toast.LENGTH_SHORT).show());
     }
 }

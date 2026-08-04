@@ -34,6 +34,12 @@ public class CustomerListActivity extends AppCompatActivity {
         loadCustomers();
     }
 
+    @Override
+    protected void onResume() {
+        super.onResume();
+        loadCustomers();
+    }
+
     private void loadCustomers() {
         repository.getAllCustomers()
                 .addOnSuccessListener(queryDocumentSnapshots -> {
@@ -52,8 +58,6 @@ public class CustomerListActivity extends AppCompatActivity {
                     });
                     rvCustomers.setAdapter(adapter);
                 })
-                .addOnFailureListener(e -> {
-                    Toast.makeText(this, "Error loading customers: " + e.getMessage(), Toast.LENGTH_SHORT).show();
-                });
+                .addOnFailureListener(e -> Toast.makeText(this, "Error loading customers: " + e.getMessage(), Toast.LENGTH_SHORT).show());
     }
 }
